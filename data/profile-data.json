@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:28:31.497110+00:00",
+  "generated_at": "2026-12-12T05:27:21.061732+00:00",
   "user": {
     "login": "brunosb",
     "name": "Bruno Silva Barbosa"
@@ -9,9 +9,9 @@
   "public_repository_count": 29,
   "private_repository_count": 65,
   "languages_by_contribution_weight": {
-    "TypeScript": 2457.94,
+    "TypeScript": 2453.95,
     "Java": 87.98,
-    "JavaScript": 56.29,
+    "JavaScript": 56.28,
     "Kotlin": 20.57,
     "Shell": 20.28,
     "Python": 17.79,
