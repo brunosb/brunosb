@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:23:35.682607+00:00",
+  "generated_at": "2026-12-20T05:23:13.433261+00:00",
   "user": {
     "login": "brunosb",
     "name": "Bruno Silva Barbosa"
@@ -9,9 +9,9 @@
   "public_repository_count": 29,
   "private_repository_count": 65,
   "languages_by_contribution_weight": {
-    "TypeScript": 2444.54,
+    "TypeScript": 2443.58,
     "Java": 87.98,
-    "JavaScript": 54.93,
+    "JavaScript": 54.91,
     "Kotlin": 20.57,
     "Shell": 20.28,
     "Python": 17.79,
@@ -26,7 +26,7 @@
     "PowerShell": 0.89,
     "Ruby": 0.88,
     "Swift": 0.67,
-    "Handlebars": 0.65,
+    "Handlebars": 0.62,
     "Starlark": 0.62,
     "Makefile": 0.41,
     "PLpgSQL": 0.39,
